@@ -1,18 +1,72 @@
-<html>
-  <head>
-    <title>><</title>
-    <meta charset="utf-8">
-    <link rel="icon" sizes="300x300" href="favicon.png" />
-    <link rel="stylesheet" href="styles.css" type="text/css">
-    <link rel="stylesheet" href="flexboxgrid.css" type="text/css">
-  </head>
-  <body class="fade">
-    <div class="row center-xs center-sm center-md center-lg middle-xs middle-sm middle-md middle-lg screen">
-      <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
-        <div class="box"><h1>bumerang.tech</h1></div>
-        <div class="box"><h1>xody.app</h1></div>
-        <div class="box"><h1>k-s.app</h1></div>     
-        <div class="box"><h1>terrx.ru</h1></div>    
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Аутсорс-разработка и техническая поддержка. Создаём сайты, веб-приложения и интеграции, развиваем существующие проекты.">
+  <title>Onosov — разработка и поддержка на аутсорсе</title>
+  <link rel="icon" href="favicon.png" type="image/png" sizes="32x32">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header frame">
+    <nav aria-label="Основная навигация">
+      <a href="#services">Услуги</a>
+      <a href="#process">Как работаем</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+  </header>
+
+  <main class="frame">
+    <section class="hero" aria-labelledby="headline">
+      <div class="hero-title">
+        <p>Разработка и поддержка на аутсорсе</p>
+        <h1 id="headline">Берём ИТ<br>в работу.</h1>
       </div>
-  </body>
+      <div class="hero-side">
+        <p class="hero-intro">Запустим новый продукт, автоматизируем процессы или подключимся к проекту, который уже работает.</p>
+        <a class="action hero-action" href="mailto:dasha@onosov.ru">Обсудить проект</a>
+      </div>
+    </section>
+
+    <section class="services" id="services" aria-labelledby="services-title">
+      <h2 id="services-title">Чем<br> поможем</h2>
+      <dl class="service-list">
+        <div>
+          <dt>Разработка</dt>
+          <dd>Создаём сайты, веб-приложения и внутренние сервисы. От требований до запуска.</dd>
+        </div>
+        <div>
+          <dt>Интеграции</dt>
+          <dd>Связываем системы через API, настраиваем обмен данными и автоматизируем рутинные операции.</dd>
+        </div>
+        <div>
+          <dt>Поддержка</dt>
+          <dd>Разбираемся в существующем коде, устраняем ошибки, обновляем зависимости и выпускаем доработки.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="process" id="process" aria-labelledby="process-title">
+      <h2 id="process-title">Как работаем</h2>
+      <ol>
+        <li><h3>Уточняем задачу</h3><p>Обсуждаем цель, текущее состояние проекта и ограничения.</p></li>
+        <li><h3>Согласуем план</h3><p>Определяем объём работ, сроки и результат первого этапа.</p></li>
+        <li><h3>Передаём результат</h3><p>Показываем работу по этапам, передаём код и договариваемся о поддержке.</p></li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="contact frame" id="contact">
+    <div class="contact-title">
+      <h2>Есть задача?</h2>
+      <a href="mailto:dasha@onosov.ru">dasha@onosov.ru</a>
+    </div>
+    <div class="details">
+      <p>ИП Оносова Дарья Алексеевна</p>
+      <p>ИНН 772077057279</p>
+      <p>ОКВЭД 62.01 — Разработка компьютерного программного обеспечения</p>
+    </div>
+  </footer>
+</body>
 </html>
